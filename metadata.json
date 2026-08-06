@@ -1,0 +1,6 @@
+{
+  "name": "MentorMind AI",
+  "description": "Intelligent AI-Powered Learning Management System with AI Tutor, Daily Work Analyzer, and Institution Administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
